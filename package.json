@@ -1,0 +1,25 @@
+{
+  "name": "@webmotionlab/bindings",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "react",
+    "vue"
+  ],
+  "scripts": {
+    "build": "tsc -p react && tsc -p vue",
+    "test": "npm run build && node verify.mjs && node client.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9",
+    "react": "^19",
+    "react-dom": "^19",
+    "@types/react": "^19",
+    "vue": "^3.5",
+    "motion": "^12",
+    "motion-v": "^1",
+    "jsdom": "^26"
+  }
+}
